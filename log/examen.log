@@ -1,0 +1,46 @@
+[2026-12-10 01:45:53] [ INFO][EmployeeController:74] Error controlado en el controller : Al querer guardar el empleado
+[2026-12-10 01:45:53] [ERROR][RestExceptionHandler:109] Error controlado en el microservicio: {"success":false,"error":{"code":400,"message":"Data enviada es invalida","details":"La edad m铆nima permitida es de 18 a帽os"},"timestamp":"2026-12-10T01:45:53.5644858"}
+[2026-12-10 01:47:22] [ INFO][EmployeeService:99] No hay coincidencias que mostrar con el nombre:
+[2026-12-10 01:47:22] [ERROR][RestExceptionHandler:109] Error controlado en el microservicio: {"success":false,"error":{"code":400,"message":"Revisar informaci贸n","details":"No hay coincidencias que mostrar con el nombre:pedro"},"timestamp":"2026-12-10T01:47:22.6096268"}
+[2026-12-10 10:19:19] [ INFO][EmployeeService:48] El ID del empleado no puede ser null
+[2026-12-10 10:19:19] [ INFO][EmployeeService:55] No se encontro el empleado con el id:
+[2026-12-10 10:19:19] [ INFO][EmployeeService:99] No hay coincidencias que mostrar con el nombre:
+[2026-12-10 10:19:19] [ INFO][EmployeeService:55] No se encontro el empleado con el id:
+[2026-12-10 10:19:19] [ INFO][EmployeeService:38] No hay empleados que mostrar
+[2026-12-10 10:19:19] [ INFO][EmployeeService:55] No se encontro el empleado con el id:
+[2026-12-10 10:19:29] [ERROR][RestExceptionHandler:109] Error controlado en el microservicio: {"success":false,"error":{"code":400,"message":"Revisar informaci髇","details":"No se encontro el empleado con el id:99"},"timestamp":[2026,12,10,10,19,29,754793200]}
+[2026-12-10 10:19:30] [ INFO][EmployeeController:74] Error controlado en el controller : Al querer guardar el empleado
+[2026-12-10 10:19:30] [ERROR][RestExceptionHandler:109] Error controlado en el microservicio: {"success":false,"error":{"code":400,"message":"Data enviada es invalida","details":"Debe proporcionar al menos un empleado"},"timestamp":[2026,12,10,10,19,30,69750800]}
+[2026-12-10 10:19:30] [ INFO][EmployeeController:74] Error controlado en el controller : Al querer guardar el empleado
+[2026-12-10 10:19:30] [ERROR][RestExceptionHandler:109] Error controlado en el microservicio: {"success":false,"error":{"code":400,"message":"Data enviada es invalida","details":"El primer nombre es obligatorio"},"timestamp":[2026,12,10,10,19,30,438095400]}
+[2026-12-10 10:19:30] [ERROR][RestExceptionHandler:109] Error controlado en el microservicio: {"success":false,"error":{"code":400,"message":"Revisar informaci髇","details":"No se encontro el empleado con el id:99"},"timestamp":[2026,12,10,10,19,30,475097100]}
+[2026-12-10 10:21:08] [ERROR][RestExceptionHandler:109] Error controlado en el microservicio: {"success":false,"error":{"code":400,"message":"Revisar informaci贸n","details":"No se encontro el empleado con el id:99"},"timestamp":[2026,12,10,10,21,8,115694400]}
+[2026-12-10 10:21:08] [ INFO][EmployeeController:74] Error controlado en el controller : Al querer guardar el empleado
+[2026-12-10 10:21:08] [ERROR][RestExceptionHandler:109] Error controlado en el microservicio: {"success":false,"error":{"code":400,"message":"Data enviada es invalida","details":"Debe proporcionar al menos un empleado"},"timestamp":[2026,12,10,10,21,8,434824700]}
+[2026-12-10 10:21:08] [ INFO][EmployeeController:74] Error controlado en el controller : Al querer guardar el empleado
+[2026-12-10 10:21:08] [ERROR][RestExceptionHandler:109] Error controlado en el microservicio: {"success":false,"error":{"code":400,"message":"Data enviada es invalida","details":"El primer nombre es obligatorio"},"timestamp":[2026,12,10,10,21,8,690573000]}
+[2026-12-10 10:21:08] [ERROR][RestExceptionHandler:109] Error controlado en el microservicio: {"success":false,"error":{"code":400,"message":"Revisar informaci贸n","details":"No se encontro el empleado con el id:99"},"timestamp":[2026,12,10,10,21,8,719300800]}
+[2026-12-10 10:21:08] [ INFO][EmployeeService:48] El ID del empleado no puede ser null
+[2026-12-10 10:21:08] [ INFO][EmployeeService:55] No se encontro el empleado con el id:
+[2026-12-10 10:21:08] [ INFO][EmployeeService:99] No hay coincidencias que mostrar con el nombre:
+[2026-12-10 10:21:09] [ INFO][EmployeeService:55] No se encontro el empleado con el id:
+[2026-12-10 10:21:09] [ INFO][EmployeeService:38] No hay empleados que mostrar
+[2026-12-10 10:21:09] [ INFO][EmployeeService:55] No se encontro el empleado con el id:
+[2026-12-10 10:24:51] [ INFO][EmployeeService:55] No se encontro el empleado con el id:
+[2026-12-10 10:24:51] [ERROR][RestExceptionHandler:109] Error controlado en el microservicio: {"success":false,"error":{"code":400,"message":"Revisar informaci贸n","details":"No se encontro el empleado con el id:200"},"timestamp":"2026-12-10T10:24:51.5237741"}
+[2026-12-10 11:46:54] [ INFO][EmployeeService:48] El ID del empleado no puede ser null
+[2026-12-10 11:46:54] [ INFO][EmployeeService:55] No se encontro el empleado con el id:
+[2026-12-10 11:46:54] [ INFO][EmployeeService:99] No hay coincidencias que mostrar con el nombre:
+[2026-12-10 11:46:54] [ INFO][EmployeeService:55] No se encontro el empleado con el id:
+[2026-12-10 11:46:54] [ INFO][EmployeeService:38] No hay empleados que mostrar
+[2026-12-10 11:46:54] [ INFO][EmployeeService:55] No se encontro el empleado con el id:
+[2026-12-10 11:47:02] [ERROR][RestExceptionHandler:109] Error controlado en el microservicio: {"success":false,"error":{"code":400,"message":"Revisar informaci髇","details":"No se encontro el empleado con el id:99"},"timestamp":[2026,12,10,11,47,2,599607600]}
+[2026-12-10 11:47:02] [ INFO][EmployeeController:74] Error controlado en el controller : Al querer guardar el empleado
+[2026-12-10 11:47:02] [ERROR][RestExceptionHandler:109] Error controlado en el microservicio: {"success":false,"error":{"code":400,"message":"Data enviada es invalida","details":"Debe proporcionar al menos un empleado"},"timestamp":[2026,12,10,11,47,2,882796600]}
+[2026-12-10 11:47:03] [ INFO][EmployeeController:74] Error controlado en el controller : Al querer guardar el empleado
+[2026-12-10 11:47:03] [ERROR][RestExceptionHandler:109] Error controlado en el microservicio: {"success":false,"error":{"code":400,"message":"Data enviada es invalida","details":"El primer nombre es obligatorio"},"timestamp":[2026,12,10,11,47,3,95534000]}
+[2026-12-10 11:47:03] [ERROR][RestExceptionHandler:109] Error controlado en el microservicio: {"success":false,"error":{"code":400,"message":"Revisar informaci髇","details":"No se encontro el empleado con el id:99"},"timestamp":[2026,12,10,11,47,3,116048200]}
+[2026-12-10 11:47:29] [ INFO][EmployeeService:99] No hay coincidencias que mostrar con el nombre:
+[2026-12-10 11:47:29] [ERROR][RestExceptionHandler:109] Error controlado en el microservicio: {"success":false,"error":{"code":400,"message":"Revisar informaci贸n","details":"No hay coincidencias que mostrar con el nombre:pedro"},"timestamp":"2026-12-10T11:47:29.7325302"}
+[2026-12-10 11:48:01] [ INFO][EmployeeService:55] No se encontro el empleado con el id:
+[2026-12-10 11:48:01] [ERROR][RestExceptionHandler:109] Error controlado en el microservicio: {"success":false,"error":{"code":400,"message":"Revisar informaci贸n","details":"No se encontro el empleado con el id:2"},"timestamp":"2026-12-10T11:48:01.2375977"}

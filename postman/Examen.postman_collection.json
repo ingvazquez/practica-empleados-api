@@ -1,0 +1,173 @@
+{
+  "info": {
+    "_postman_id": "652691ab-6ad8-4eac-b772-9971c6cfdbcd",
+    "name": "Examen",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "4873475"
+  },
+  "item": [
+    {
+      "name": "employees",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8095/examen/api/employees",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8095",
+          "path": [
+            "examen",
+            "api",
+            "employees"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "getEmployeeForId",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8095/examen/api/employees/1",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8095",
+          "path": [
+            "examen",
+            "api",
+            "employees",
+            "1"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "searchEmployees",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8095/examen/api/employees/search?name=pedro",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8095",
+          "path": [
+            "examen",
+            "api",
+            "employees",
+            "search"
+          ],
+          "query": [
+            {
+              "key": "name",
+              "value": "pedro"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "saveEmployees",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"empleados\": [\r\n        {\r\n            \"primerNombre\": \"Antonio\",\r\n            \"segundoNombre\": \"\",\r\n            \"apellidoPaterno\": \"Vazquez\",\r\n            \"apellidoMaterno\": \"Ballona\",\r\n            \"edad\": 0,\r\n            \"sexo\": \"MASCULINO\",\r\n            \"fechaNacimiento\": \"13-06-1989\",\r\n            \"puesto\": \"Gerente\",\r\n            \"estado\": true\r\n        },\r\n        {\r\n            \"primerNombre\": \"Anthony\",\r\n            \"segundoNombre\": \"Robert\",\r\n            \"apellidoPaterno\": \"Morales\",\r\n            \"apellidoMaterno\": \"Magaña\",\r\n            \"edad\": 0,\r\n            \"sexo\": \"MASCULINO\",\r\n            \"fechaNacimiento\": \"17-08-1985\",\r\n            \"puesto\": \"Director\",\r\n            \"estado\": true\r\n        }\r\n    ]\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8095/examen/api/employees",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8095",
+          "path": [
+            "examen",
+            "api",
+            "employees"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "updateeEmployees",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"edad\": 34\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8095/examen/api/employees/1",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8095",
+          "path": [
+            "examen",
+            "api",
+            "employees",
+            "1"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "deleteEmployee",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8095/examen/api/employees/2",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8095",
+          "path": [
+            "examen",
+            "api",
+            "employees",
+            "2"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
